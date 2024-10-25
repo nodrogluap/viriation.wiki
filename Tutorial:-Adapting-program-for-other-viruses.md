@@ -3,10 +3,10 @@ This tutorial will guide you through adapting the viriation program for any viru
 # Installation
 Follow steps 1, 2, 3, and 5 of the [installation guide](https://github.com/davidhy8/viriation/wiki/Installation-Guide) to setup the program. 
 
-Visit the notebook [`notebook/tutorial.ipynb`](https://github.com/davidhy8/viriation/blob/0edf19591bf629a4932d6914d280c05c634fb945/notebook/tutorial.ipynb) for complete details.
+Visit the notebook [`notebook/tutorial.ipynb`](https://github.com/nodrogluap/viriation/blob/35c43c3b9f174bbebe9f97298861edb465d3c0a2/notebooks/tutorial.ipynb) for complete details.
 
 # Modify models
-The current PubMedBERT model is specifically trained to identify text chunks discussing SARS-CoV-2 mutations, so it will not flag texts reporting mutations from other viruses. To adapt the BERT model for your virus of interest, we recommend following the same procedure we used to train our PubMedBERT model, as outlined in `notebook/train.ipynb`. You can find detailed instructions [here](https://github.com/davidhy8/viriation/wiki/Model-Training-for-COVID%E2%80%9019).
+The current PubMedBERT model is specifically trained to identify text chunks discussing SARS-CoV-2 mutations, so it will not flag texts reporting mutations from other viruses. To adapt the BERT model for your virus of interest, we recommend following the same procedure we used to train our PubMedBERT model, as outlined in `notebook/train.ipynb`. You can find detailed instructions [here](https://github.com/nodrogluap/viriation/wiki/Model-Training-for-COVID%E2%80%9019).
 
 ## Fine-tune BERT model
 If a database of mutations is not available for your virus of interest, you may need to manually prepare data to train the BERT model. In our study on SARS-CoV-2, we used 300 positive and 300 negative examples of literature (publications, preprints, and grey literature) reporting SARS-CoV-2 mutations. We recommend preparing a similar amount of data for your virus if possible. If very few relevant publications are available for your virus, it may be useful to use our pre-trained SARS-CoV-2 model as a base model and fine-tune it with the limited data you have.
